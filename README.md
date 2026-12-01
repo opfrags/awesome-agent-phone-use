@@ -46,6 +46,15 @@ Systems that let a model operate a phone through screenshots, UI trees, or tool 
 
 - [Mobilerun](https://github.com/droidrun/mobilerun) - Open-source framework for running agents on real and virtual Android and iOS devices, with a hosted cloud option. Android goes through adb or a portal app; a local iPhone is documented as software control via `mobilerun-ios` and WebDriverAgent.
 - [mobile-mcp](https://github.com/mobile-next/mobile-mcp) - MCP server that lets an MCP-compatible agent drive iOS and Android emulators, simulators, and real devices from accessibility snapshots, with screenshots as a fallback.
+- [Pinky](https://github.com/DIYgod/pinky) - Local MCP gateway and companion apps that let an agent operate a real iPhone or Android phone, with the person approving risky steps.
+- [Poki](https://github.com/JosssphZhou/poki) - Open-source agent app that runs on a real iPhone, reads the screen, and taps, types, and swipes in apps. A separate Mac MCP server can drive an iPhone or the iOS Simulator.
+- [OpenLolo](https://github.com/sparkyideainc/openlolo) - Linux box and MCP server that drives a real iPhone over USB or Wi-Fi through Apple's CoreDevice services, with nothing installed on the phone.
+- [Zeptap](https://zeptap.com) - Mac app and local MCP server that shows a real iPhone screen over USB and sends taps and typing over Bluetooth through AssistiveTouch.
+- [Mobster](https://mobster.dev) - Mac app and MCP server for testing and driving apps on a real iPhone or the iOS Simulator, using a signed WebDriverAgent helper on the phone.
+- [iphone-cli](https://github.com/HyunSeob/iphone-cli) - CLI and MCP server that reads a real iPhone's accessibility tree and sends input over Apple's developer services, without WebDriverAgent or an app on the phone.
+- [Open iPhone Use](https://github.com/semsturgut/open-iphone-use) - MCP server that streams a connected iPhone's screen and sends taps, swipes, and typing through Xcode CoreDevice services, with nothing installed on the phone.
+- [iPhone-mcp](https://github.com/blitzdotdev/iPhone-mcp) - MCP server for macOS that drives real iPhones and the iOS Simulator through WebDriverAgent.
+- [iphone-mirror-mcp](https://github.com/nickatnight96/iphone-mirror-mcp) - MCP server that drives a real iPhone through the macOS iPhone Mirroring app, and can also automate Xcode simulator and device testing.
 - [AppAgent](https://github.com/TencentQQGYLab/AppAgent) - Multimodal Android agent that learns an app by exploring or watching a demo, then completes tasks through taps and swipes. A [v2 paper](https://arxiv.org/abs/2408.11824) exists; public code is for v1. ([paper](https://arxiv.org/abs/2312.13771)).
 - [Mobile-Agent](https://github.com/X-PLUG/MobileAgent) - Visual Android and HarmonyOS agent family from X-PLUG, from the original multimodal agent through a multi-agent [v2](https://arxiv.org/abs/2406.01014) to [v3 / GUI-Owl](https://arxiv.org/abs/2508.15144), including the longer-horizon [Mobile-Agent-E](https://arxiv.org/abs/2501.11733) variant. iOS is not supported. ([v1 paper](https://arxiv.org/abs/2401.16158)).
 - [AutoDroid](https://github.com/MobileLLM/AutoDroid) - LLM-powered Android task automation built on DroidBot, run from a host over adb. ([paper](https://arxiv.org/abs/2308.15272)).
@@ -77,10 +86,13 @@ What most of the frameworks above are built on. Also fine on their own for plain
 - [pymobiledevice3](https://github.com/doronz88/pymobiledevice3) - Pure-Python toolkit for talking to real iPhones (pairing, tunnels, diagnostics, and related services), often used under iOS automation stacks.
 - [Appium](https://appium.io/docs/en/latest/) - Cross-platform UI automation on top of XCUITest / WebDriverAgent and Android UI Automator, and a common backend for agent tools. ([code](https://github.com/appium/appium)).
 - [Maestro](https://github.com/mobile-dev-inc/Maestro) - YAML-based mobile UI testing for Android devices and emulators and for the iOS Simulator. A physical iPhone is not a documented first-class path. ([docs](https://docs.maestro.dev)).
+- [Turbotap](https://github.com/Maxteabag/turbotap) - CLI that runs multi-step UI flows on a real iPhone over Wi-Fi through a patched WebDriverAgent, and returns JSON of the on-screen text and controls.
 - [uiautomator2](https://github.com/openatx/uiautomator2) - Python wrapper around Android UI Automator, widely used in research agents and custom Android automation.
 - [DroidBot](https://github.com/honeynet/droidbot) - Input-generation and UI-exploration tool for Android, and the automation backbone under AutoDroid.
 - [scrcpy](https://github.com/Genymobile/scrcpy) - Mirrors and controls an Android device from a desktop, which is useful while watching or intervening in an agent run.
 - [DeviceFarmer STF](https://github.com/DeviceFarmer/stf) - Open-source web farm (formerly OpenSTF) for remote software control and screen streaming of physical Android devices.
+- [ESP32 iPhone Agent](https://github.com/onehumanbeing/esp32-iphone-agent) - Open-source ESP32 setup that receives the iPhone's screen over AirPlay and sends taps and typing as a USB or Bluetooth HID keyboard and mouse.
+- [Phone Use](https://github.com/lxe/phoneuse) - Desktop app that shows an iPhone's screen on a computer and lets a person or an agent tap and type through a small board that presents as a Bluetooth keyboard and mouse.
 
 ## Benchmarks and datasets
 
@@ -123,6 +135,9 @@ A machine physically touches the screen (sometimes buttons too). The phone sees 
 
 - [Tapster](https://tapster.io/tapster-robotics-product-page) - Delta robot that taps and swipes a phone or tablet touchscreen, with a mounted camera, aimed at functional testing and device provisioning. An earlier open-source design lives in the [tapsterbot](https://github.com/tapsterbot/tapsterbot) repo.
 - [Mobot](https://www.mobot.io) - Robots that tap real iOS and Android devices for app QA, run as a managed service where people review the failures. ([FAQ](https://www.mobot.io/faq)).
+- [PhysiClaw](https://github.com/physiclaw/PhysiClaw) - Open-source gantry and camera kit that physically taps a real iPhone so an agent can operate apps, with nothing installed on the phone.
+- [PhonePilot](https://github.com/revan-zhang/PhonePilot) - Desktop app and MCP server that commands a robotic arm to tap a phone screen while a camera watches it.
+- [See-Control](https://arxiv.org/abs/2512.08629) - Research framework and benchmark for operating a smartphone with a low-DoF robotic arm, without ADB or other software injection. Public code is not available.
 - [Pichnett](https://pichnett.com) - A robot that taps a real iPhone for AI agents while a camera watches the screen. Still a prototype, not yet shown doing a live task; early access opens 15 January 2027.
 
 ## Related lists
